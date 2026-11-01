@@ -3,9 +3,9 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "pikvm-client"
+name = "pikvm-aio"
 version = "0.1.6"
-description = "Command-line interface (CLI) and asynchronous client library for PiKVM"
+description = "Asynchronous Python client library and CLI for PiKVM"
 readme = "README.md"
 requires-python = ">=3.11"
 license = { text = "MIT" }
@@ -50,9 +50,9 @@ pikvm-cli = "pikvm_cli.cli:main"
 pikvm = "pikvm_cli.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/adamoutler/pikvm-cli"
-Repository = "https://github.com/adamoutler/pikvm-cli"
-Issues = "https://github.com/adamoutler/pikvm-cli/issues"
+Homepage = "https://github.com/adamoutler/pikvm-aio"
+Repository = "https://github.com/adamoutler/pikvm-aio"
+Issues = "https://github.com/adamoutler/pikvm-aio/issues"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/pikvm_client", "src/pikvm_cli", "src/pikvm_aio"]
